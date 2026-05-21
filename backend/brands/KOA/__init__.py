@@ -1,0 +1,1 @@
+"""KOA brand package."""
